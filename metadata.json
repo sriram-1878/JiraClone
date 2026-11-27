@@ -1,0 +1,6 @@
+{
+  "name": "Flowboard",
+  "description": "Professional Jira-inspired project management, Kanban sprint board, and engineering delivery workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
