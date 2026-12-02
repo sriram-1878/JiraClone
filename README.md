@@ -70,7 +70,7 @@ PORT=3000
    ```bash
    npm run dev
    ```
-6. Open [http://localhost:3000](http://localhost:3000) in your browser.
+6. Open [http://localhost:3000](https://jiraclone-1.onrender.com) in your browser.
 7. Build for production:
    ```bash
    npm run build
